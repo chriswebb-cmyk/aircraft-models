@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 821aa24575d31694886a93869f0ecc2e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 255143
+  packageName: Military Helicopter Asset
+  packageVersion: 1.1
+  assetPath: Assets/MilitaryHelicopter/Prefabs/Helicopter.prefab
+  uploadId: 642498

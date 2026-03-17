@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: a0f5eb723594f5141b9821df7e6f8cb1
+timeCreated: 1537548414
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 129057
+  packageName: Helicopter R44
+  packageVersion: 1.0
+  assetPath: Assets/Helicopter/Prefabs/Helicopter_Orange.prefab
+  uploadId: 269532

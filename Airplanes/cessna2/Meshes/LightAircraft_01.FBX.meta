@@ -1,0 +1,203 @@
+fileFormatVersion: 2
+guid: e39b605fa766a8c4a82b9ea309fd4113
+ModelImporter:
+  serializedVersion: 22
+  fileIDToRecycleName:
+    100000: aileron_l
+    100002: aileron_r
+    100004: controlWheel_l
+    100006: controlWheel_r
+    100008: elevators
+    100010: flap_l
+    100012: flap_r
+    100014: headLights
+    100016: instruments
+    100018: interior
+    100020: //RootNode
+    100022: propeller
+    100024: rudder
+    100026: seat_b
+    100028: seat_f_l
+    100030: seat_f_r
+    100032: steering-frontWheel
+    100034: wheel_f
+    100036: wheel_l
+    100038: wheel_r
+    400000: aileron_l
+    400002: aileron_r
+    400004: controlWheel_l
+    400006: controlWheel_r
+    400008: elevators
+    400010: flap_l
+    400012: flap_r
+    400014: headLights
+    400016: instruments
+    400018: interior
+    400020: //RootNode
+    400022: propeller
+    400024: rudder
+    400026: seat_b
+    400028: seat_f_l
+    400030: seat_f_r
+    400032: steering-frontWheel
+    400034: wheel_f
+    400036: wheel_l
+    400038: wheel_r
+    2100000: Chrome
+    2100002: paintWhite
+    2100004: paintBlue
+    2100006: Windows
+    2100008: Metal
+    2100010: Black
+    2100012: interior
+    2100014: lightsOrange
+    2100016: lightsRed
+    2100018: lightsWhite
+    2300000: aileron_l
+    2300002: aileron_r
+    2300004: controlWheel_l
+    2300006: controlWheel_r
+    2300008: elevators
+    2300010: flap_l
+    2300012: flap_r
+    2300014: headLights
+    2300016: instruments
+    2300018: interior
+    2300020: //RootNode
+    2300022: propeller
+    2300024: rudder
+    2300026: seat_b
+    2300028: seat_f_l
+    2300030: seat_f_r
+    2300032: steering-frontWheel
+    2300034: wheel_f
+    2300036: wheel_l
+    2300038: wheel_r
+    3300000: aileron_l
+    3300002: aileron_r
+    3300004: controlWheel_l
+    3300006: controlWheel_r
+    3300008: elevators
+    3300010: flap_l
+    3300012: flap_r
+    3300014: headLights
+    3300016: instruments
+    3300018: interior
+    3300020: //RootNode
+    3300022: propeller
+    3300024: rudder
+    3300026: seat_b
+    3300028: seat_f_l
+    3300030: seat_f_r
+    3300032: steering-frontWheel
+    3300034: wheel_f
+    3300036: wheel_l
+    3300038: wheel_r
+    4300000: LightAircraft_01
+    4300002: wheel_r
+    4300004: wheel_l
+    4300006: steering-frontWheel
+    4300008: wheel_f
+    4300010: rudder
+    4300012: propeller
+    4300014: interior
+    4300016: controlWheel_l
+    4300018: controlWheel_r
+    4300020: instruments
+    4300022: seat_f_r
+    4300024: seat_f_l
+    4300026: seat_b
+    4300028: headLights
+    4300030: flap_r
+    4300032: flap_l
+    4300034: elevators
+    4300036: aileron_r
+    4300038: aileron_l
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 167984
+  packageName: Low Poly Light Aircraft 01
+  packageVersion: 1.0
+  assetPath: Assets/LightAircraft_01/Meshes/LightAircraft_01.FBX
+  uploadId: 365811

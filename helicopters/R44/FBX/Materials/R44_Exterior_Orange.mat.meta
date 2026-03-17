@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 78597bc9ed5fd1f49afec545eb4a30d8
+timeCreated: 1537104925
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 129057
+  packageName: Helicopter R44
+  packageVersion: 1.0
+  assetPath: Assets/Helicopter/FBX/Materials/R44_Exterior_Orange.mat
+  uploadId: 269532

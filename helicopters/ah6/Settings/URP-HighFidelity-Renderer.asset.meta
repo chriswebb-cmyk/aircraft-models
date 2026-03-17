@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5160d745a1f61f54892803652c210c7c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 255143
+  packageName: Military Helicopter Asset
+  packageVersion: 1.1
+  assetPath: Assets/MilitaryHelicopter/Settings/URP-HighFidelity-Renderer.asset
+  uploadId: 642498

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3382516b9ea4e014da6e0010b118f33a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 255143
+  packageName: Military Helicopter Asset
+  packageVersion: 1.1
+  assetPath: Assets/MilitaryHelicopter/Materials/Glass.mat
+  uploadId: 642498

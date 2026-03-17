@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f8915c3defe223146a6d28de6a239ec9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 255143
+  packageName: Military Helicopter Asset
+  packageVersion: 1.1
+  assetPath: Assets/MilitaryHelicopter/Settings/UniversalRenderPipelineGlobalSettings.asset
+  uploadId: 642498

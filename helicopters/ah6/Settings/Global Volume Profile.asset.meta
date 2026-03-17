@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 11ec9fe23d4744a4d9aba8ec341043c0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 255143
+  packageName: Military Helicopter Asset
+  packageVersion: 1.1
+  assetPath: Assets/MilitaryHelicopter/Settings/Global Volume Profile.asset
+  uploadId: 642498
